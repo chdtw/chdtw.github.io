@@ -1,0 +1,87 @@
+# David 大衛哥小顧問：鍾德霖（David Chung）的金融業管理顧問筆記
+
+> 星普思 Synpulse Taiwan 副合夥人、北亞區 Data & AI 團隊負責人鍾德霖博士（David Chung, Ph.D.）的個人網站，寫金融業（銀行、保險、證券、私人銀行與財富管理）的資料治理、知識金庫與 AI 治理。中文版在 https://chdtw.github.io/，英文版在 https://chdtw.github.io/en/。
+
+我是 David Chung，星普思 Synpulse Taiwan 副合夥人。工程博士的訓練，是把複雜的系統拆開、建模，再用資料驗證。這套方法，我從 2017 年起用在金控、銀行、保險與證券業的顧問工作上：從資料治理、機器學習模型、氣候風險，做到現在的生成式 AI 與知識金庫。
+
+經歷：臺大土木工程博士；GARP SCR 永續與氣候風險證照；金融研訓院、台北金融基金會講師。
+
+## 主題
+
+- [資料/知識/AI治理](https://chdtw.github.io/ai-governance/): 金融業的 AI 治理、知識治理與資料治理：框架怎麼落地、權責怎麼分、工具怎麼接。
+- [知識金庫](https://chdtw.github.io/knowledge-vault/): 金融業的知識金庫（Knowledge Vault）：是什麼、解決什麼問題、怎麼建。
+- [財富管理與私銀](https://chdtw.github.io/wealth/): 私人銀行與財富管理的業務經營、數位轉型與 AI 應用。
+- [市場情報](https://chdtw.github.io/market-intel/): 每週六由 AI 自動彙整金融業（銀行、保險、證券、私銀財管）在數據、知識與 AI 治理上的監理與產業動態：誰在哪天發了什麼，每一條都附原始出處。（提醒：本區文章完全由 AI 依預設撰文規則自動查證、編寫與發佈，未經任何人工審核處理。）
+
+## 資料/知識/AI治理
+
+- [\[數據治理 #7\] 從 CDO，到CAO，再到 “CDAIO”，會不會又是一種 ”頭銜通膨”?](https://chdtw.github.io/ai-governance/dg-07): 頭銜從 CDO、CDAO 換到 CDAIO，背後是金融業看待資料的三次轉變。真正該問的是：AI 沒發揮價值時，誰負責？
+- [\[數據治理 #6\] 數據治理如何落地?](https://chdtw.github.io/ai-governance/dg-06): 近期接到多個客戶以及合作夥伴的提問，關於數據治理總是無法落地的問題。在本篇文章中將重點式地介紹我們的經驗與觀察，並且提供發想的方向供參考。
+- [\[數據治理 #5\] 黃金規則](https://chdtw.github.io/ai-governance/dg-05)
+- [\[數據治理 #4\] 資料策略](https://chdtw.github.io/ai-governance/dg-04)
+- [\[數據治理 #3\] 數據治理常見的痛點](https://chdtw.github.io/ai-governance/dg-03): 長期以來數據治理對金融機構來說重要性不言可喻，但往往投入數據治理資源的優先序相對並不高。然而近幾年隨著資料科學、AI乃至於生成式AI（Gen AI）的興起，數據治理的重要性不斷因為技術的演進而進一步「被迫地」突顯出來。在…
+- [\[數據治理 #2\] 數據治理常見的迷思](https://chdtw.github.io/ai-governance/dg-02)
+- [\[數據治理 #1\] Gen AI 如何提昇金融業的數據治理?](https://chdtw.github.io/ai-governance/dg-01): 長期以來數據治理對金融機構來說重要性不言可喻，但往往投入數據治理資源的優先序相對並不高。然而近幾年隨著資料科學、AI乃至於生成式AI（Gen AI）的興起，數據治理的重要性不斷因為技術的演進而進一步「被迫地」突顯出來。在…
+
+## 知識金庫
+
+- [從文件入庫後的那一步「匯煉」來瞭解知識金庫 ( Knowledge Vault ) 與傳統知識庫 ( Knowledge Base ) 的差別 ( Part 1)](https://chdtw.github.io/knowledge-vault/kv-03): 傳統的知識庫收下文件、建好索引就結束了。知識金庫還會把新內容拆開、和既有的內容比對、判斷它改變了什麼、再寫回去。差別從這一步開始。
+- [四個現象來診斷組織的知識治理是否 AI Ready](https://chdtw.github.io/knowledge-vault/kv-02): 擴大使用 AI 之前，先聽會議室裡有沒有出現這四件事。中兩句以上，我會建議先不要擴大。這篇只做診斷，不開藥方。
+- [理專(RM)憑什麼把腦袋裡的東西交出來？](https://chdtw.github.io/knowledge-vault/kv-01): 還沒有銀行公開證明做成過。我的答案是先讓 RM 自己賺到，知識是順便留下的。
+
+## 財富管理與私銀
+
+- [複雜的財富來源無法標準化，AI 怎麼可能判？](https://chdtw.github.io/wealth/faq-01): 沒有萬用清單，AI 也不取代專家。能標準化的是判斷的邏輯，不是每一個案件。
+- [【人工智慧於私銀與財管業務系列】#3 如何利用 Gen AI來提高收益？以客戶洞察為例](https://chdtw.github.io/wealth/pbwm-03)
+- [【人工智慧於私銀與財管業務系列】#2 AI 可為私銀與財管業務的哪些面向帶來效益?](https://chdtw.github.io/wealth/pbwm-02): 在本系列文章中，我們將深入探討人工智慧（AI）如何變革私銀與財管業務。而本篇文章將聚焦 到底AI技術可為私銀與財管業務的哪些面向帶來效益？
+- [【人工智慧於私銀與財管業務系列】#1 對於私銀財管而言，Gen AI 意味著什麼？](https://chdtw.github.io/wealth/pbwm-01): 人工智慧 (AI) 正在快速變革金融業，從提升客戶體驗到優化內部運作，AI 的應用無所不在，對於金融業而言，AI 的整合正在重新定義金融服務的標準。本篇短文將聚焦各金融機構如何辨別出「最佳的」生成式AI於其在私銀與財管業…
+
+## 市場情報
+
+> 提醒：本區文章完全由 AI 依預設撰文規則自動查證、編寫與發佈，未經任何人工審核處理。
+
+- [工具目錄不再只是 IT 資產清單：當監理開始點名 MCP](https://chdtw.github.io/market-intel/intel-04): 11 月 2 日，香港金管局發布了一份《銀行業代理 AI 治理》討論文件。文件的通報範本裡有一個細節，值得金融機構的 CIO 與 CDO 留意：重大 AI agent 的監理通報，明文要求提交「工具目錄」，而且指名要列出…
+- [從一家銀行到一座金融中心：ISO 42001 的取證競賽升級了](https://chdtw.github.io/market-intel/intel-05): 今年 2 月，印度 Axis Bank 成為全球第一家取得 ISO/IEC 42001 認證的金融機構時，這則消息很容易被讀成一則公關新聞。十個月後的 11 月 17 日，杜拜國際金融中心（DIFC）宣布成為全球第一個取…
+- [14 項自評的隱藏考題：你的機構裡有多少「非人類員工」沒人管？](https://chdtw.github.io/market-intel/intel-06): 11 月 27 日，金管會正式發布「金融業資安防護強化措施」：全體 230 家金融機構要在今年底前完成 14 項資安控制自評，提報最近一次董事會，有缺失的要訂出改善期限，董事會逐季追蹤。觸發背景講得很白：AI 工具讓攻擊…
+- [市場情報週報 11/21–11/27｜FCA 要求代理 AI 業者釐清核准範圍，美國銀行收緊內部 AI 代理權限](https://chdtw.github.io/market-intel/intel-01): 英國 FCA 於 11 月 24 日說明對代理 AI 的監理立場；路透 11 月 23 日報導多家美國銀行限制內部 AI 代理的權限；香港金管局就代理 AI 治理徵詢意見，回覆期限 2027 年 2 月 1 日。
+- [市場情報週報 11/21–11/27｜金管會提列資安防護強化措施，要求年底前完成 14 項自評並提報董事會](https://chdtw.github.io/market-intel/intel-02): 金管會 11 月 26 日發布「金融業資安防護強化措施」，要求金融機構於 115 年底前完成 14 項自評並提報董事會；韓國金融委要求 11 月 30 日與 12 月 31 日前完成兩輪檢查；英國央行、PRA 與 FCA 就網路韌性指引徵詢至 2027 年 2 月 26 日。
+- [市場情報週報 11/21–11/27｜歐盟 AI Act 12 月 2 日起適用新增禁令，既有生成式系統須完成內容標記](https://chdtw.github.io/market-intel/intel-03): 依 Regulation (EU) 2026/1744，歐盟 AI Act 第 5 條新增禁令自 12 月 2 日起適用，2026 年 8 月 2 日前上市的生成式 AI 系統須在同日前符合第 50(2) 條標記義務；BSI 發出第 50 張 ISO/IEC 42001 證書，杜拜 DIFC 成為首個取得該認證的金融中心。
+
+## 關於與聯絡
+
+- [關於我](https://chdtw.github.io/about): 職稱、經歷與聯絡方式
+- [LinkedIn](https://www.linkedin.com/in/davidchungtw/): 鍾德霖（David Chung）的 LinkedIn
+- [星普思 Synpulse](https://www.synpulse.com/): 任職的管理顧問公司
+
+## 站外文章
+
+- [數據治理中的資料策略（Trinity Pro觀點，NetPro，2025-07-16）](https://www.netpro.com.tw/data-strategy/): 鍾德霖博士以星普思副合夥人身分撰寫，內容同本站〈\[數據治理 #4\] 資料策略〉
+
+## English
+
+- [English site](https://chdtw.github.io/en/): David Chung, a Management Consultant's Blog
+- [About](https://chdtw.github.io/en/about): title, background and contact
+- [Data, Knowledge & AI Governance](https://chdtw.github.io/en/ai-governance/): AI, knowledge and data governance in financial services: putting frameworks into practice, assigning accountability and connecting the tools.
+  - [\[Data Governance #7\] From CDO to CAO, and Now “CDAIO”: Is This Just Another Case of “Title Inflation”?](https://chdtw.github.io/en/ai-governance/dg-07)
+  - [\[Data Governance #6\] How Can Data Governance Be Put into Practice?](https://chdtw.github.io/en/ai-governance/dg-06)
+  - [\[Data Governance #5\] Golden Rules](https://chdtw.github.io/en/ai-governance/dg-05)
+  - [\[Data Governance #4\] Data Strategy](https://chdtw.github.io/en/ai-governance/dg-04)
+  - [\[Data Governance #3\] Common Pain Points in Data Governance](https://chdtw.github.io/en/ai-governance/dg-03)
+  - [\[Data Governance #2\] Common Misconceptions About Data Governance](https://chdtw.github.io/en/ai-governance/dg-02)
+  - [\[Data Governance #1\] How Can GenAI Strengthen Data Governance in Financial Services?](https://chdtw.github.io/en/ai-governance/dg-01)
+- [Knowledge Vault](https://chdtw.github.io/en/knowledge-vault/): Knowledge vaults for financial institutions: what they are, which problems they solve and how to build one.
+  - [Refining, the Step After a Document Comes In: How a Knowledge Vault Differs from a Traditional Knowledge Base (Part 1)](https://chdtw.github.io/en/knowledge-vault/kv-03)
+  - [Four Signs That Show Whether Your Knowledge Governance Is AI-Ready](https://chdtw.github.io/en/knowledge-vault/kv-02)
+  - [Why Would a Relationship Manager (RM) Hand Over What's in Their Head?](https://chdtw.github.io/en/knowledge-vault/kv-01)
+- [Wealth Management & Private Banking](https://chdtw.github.io/en/wealth/): Running private banking and wealth management: the business, digital transformation and AI.
+  - [Complex Sources of Wealth Can't Be Standardised, So How Could AI Judge Them?](https://chdtw.github.io/en/wealth/faq-01)
+  - [\[AI for Private Banking & Wealth Management #3\] How Can Gen AI Increase Revenue? The Case of Customer Insights](https://chdtw.github.io/en/wealth/pbwm-03)
+  - [\[AI for Private Banking & Wealth Management #2\] Where Can AI Bring Benefits to Private Banking and Wealth Management?](https://chdtw.github.io/en/wealth/pbwm-02)
+  - [\[AI for Private Banking & Wealth Management #1\] What Does Gen AI Mean for Private Banking and Wealth Management?](https://chdtw.github.io/en/wealth/pbwm-01)
+- [Market Intelligence](https://chdtw.github.io/en/market-intel/): Every Saturday, an AI-compiled digest of regulatory and industry developments in data, knowledge and AI governance across banking, insurance, securities and wealth management: who published what, and when, with the original source for every item. (Note: every article in this section is fact-checked, written and published entirely by AI under preset writing rules, with no human review of any kind.)
+  - [The tool catalogue is no longer just an IT asset list: when regulators start naming MCP](https://chdtw.github.io/en/market-intel/intel-04)
+  - [From one bank to an entire financial centre: the ISO 42001 certification race has moved up a level](https://chdtw.github.io/en/market-intel/intel-05)
+  - [The hidden question in Taiwan's 14-item cyber self-assessment: who manages your non-human employees?](https://chdtw.github.io/en/market-intel/intel-06)
+  - [Market Intelligence, 21–27 November 2026 | FCA tells agentic-AI providers to work out what needs authorisation; US banks tighten internal AI-agent controls](https://chdtw.github.io/en/market-intel/intel-01)
+  - [Market Intelligence, 21–27 November 2026 | Taiwan's FSC requires 14 cyber self-assessment items to be completed and put to boards by year-end](https://chdtw.github.io/en/market-intel/intel-02)
+  - [Market Intelligence, 21–27 November 2026 | New EU AI Act prohibitions apply from 2 December; legacy generative systems must mark their output by the same date](https://chdtw.github.io/en/market-intel/intel-03)

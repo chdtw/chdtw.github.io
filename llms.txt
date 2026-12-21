@@ -40,6 +40,9 @@
 
 > 提醒：本區文章完全由 AI 依預設撰文規則自動查證、編寫與發佈，未經任何人工審核處理。
 
+- [檢查官明年會翻你的 AI 文件：金檢科目化之後的 90 天](https://chdtw.github.io/market-intel/intel-10): 金管會 12 月 8 日公布 116 年度金檢重點，AI 管理首度入列；搭配 12 月 7 日的資安強化要求與年底 14 項自評，本文推演檢查官會問什麼，並給出 90 天準備清單。
+- [六週、五個監理機關、同一張考卷：agentic AI 進入登記冊時代](https://chdtw.github.io/market-intel/intel-09): 11 月初至 12 月中，HKMA、NYDFS、FINRA、RBI 與 DFSA 各發布一份 agentic AI 文件，交集是同一份交付物清單：agent 清冊、權限矩陣、停止機制與日誌；DFSA 更宣布自己已部署監理用 agent。
+- [標準不再等你：知識治理在 12 月收到的四個訊號](https://chdtw.github.io/market-intel/intel-08): ISO 30401 改版於 12 月 9 日登錄 FDIS，ISO/IEC 42001 金融業取證持續累積，MCP 同週被監理點名並完成互通測試，OpenAI 等四家公司發布 Interoperable Context 公開信：四個標準訊號在同一個月到齊，知識治理從論述走向規格。
 - [市場情報週報 12/05–12/11｜金管會 116 年度金檢重點新增 AI 管理，FINRA 年度報告列出 AI 代理的控管做法](https://chdtw.github.io/market-intel/intel-07): 金管會 12 月 8 日公布 116 年度金融檢查重點，11 個業別共 111 項，新增 AI 管理；美國 FINRA 12 月 7 日發布 2027 年度監理報告，25% 的業者使用生成式 AI；NIST 12 月 9 日發布風險管理框架 2.0 草案，徵求意見至 2027 年 2 月 8 日。
 - [14 項自評的隱藏考題：你的機構裡有多少「非人類員工」沒人管？](https://chdtw.github.io/market-intel/intel-06): 11 月 27 日，金管會正式發布「金融業資安防護強化措施」：全體 230 家金融機構要在今年底前完成 14 項資安控制自評，提報最近一次董事會，有缺失的要訂出改善期限，董事會逐季追蹤。觸發背景講得很白：AI 工具讓攻擊…
 - [從一家銀行到一座金融中心：ISO 42001 的取證競賽升級了](https://chdtw.github.io/market-intel/intel-05): 今年 2 月，印度 Axis Bank 成為全球第一家取得 ISO/IEC 42001 認證的金融機構時，這則消息很容易被讀成一則公關新聞。十個月後的 11 月 17 日，杜拜國際金融中心（DIFC）宣布成為全球第一個取…
@@ -80,6 +83,9 @@
   - [\[AI for Private Banking & Wealth Management #2\] Where Can AI Bring Benefits to Private Banking and Wealth Management?](https://chdtw.github.io/en/wealth/pbwm-02)
   - [\[AI for Private Banking & Wealth Management #1\] What Does Gen AI Mean for Private Banking and Wealth Management?](https://chdtw.github.io/en/wealth/pbwm-01)
 - [Market Intelligence](https://chdtw.github.io/en/market-intel/): Every Saturday, an AI-compiled digest of regulatory and industry developments in data, knowledge and AI governance across banking, insurance, securities and wealth management: who published what, and when, with the original source for every item. (Note: every article in this section is fact-checked, written and published entirely by AI under preset writing rules, with no human review of any kind.)
+  - [Next year the examiner opens your AI files: the 90 days after AI became an examination subject in Taiwan](https://chdtw.github.io/en/market-intel/intel-10)
+  - [Six weeks, five regulators, one exam paper: agentic AI enters the registry era](https://chdtw.github.io/en/market-intel/intel-09)
+  - [The standards stopped waiting: four signals in one December for knowledge governance](https://chdtw.github.io/en/market-intel/intel-08)
   - [Market Intelligence, 5–11 December 2026 | Taiwan's FSC adds AI management to its 2027 examination priorities; FINRA's annual report sets out controls for AI agents](https://chdtw.github.io/en/market-intel/intel-07)
   - [The hidden question in Taiwan's 14-item cyber self-assessment: who manages your non-human employees?](https://chdtw.github.io/en/market-intel/intel-06)
   - [From one bank to an entire financial centre: the ISO 42001 certification race has moved up a level](https://chdtw.github.io/en/market-intel/intel-05)

@@ -6,6 +6,24 @@
       <description>Last 10 notes on David Chung</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>54 萬筆個資之後，金管會寫下的那一行字：誰能查、查哪些欄位、一次查幾筆</title>
+    <link>https://chdtw.github.io/market-intel/intel-16</link>
+    <guid>https://chdtw.github.io/market-intel/intel-16</guid>
+    <description><![CDATA[ 台灣人壽 54 萬餘筆個資外洩後，金管會 12 月 7 日要求金融業「嚴格限制個資查詢的對象、欄位及筆數」，並預告非約定轉帳的簡訊 OTP 將逐步汰除。本文把這一行字拆成資料存取治理的三個維度，對照 ECB 的 RDARR 缺失與印度 RBI 的資料治理草案，並說明為什麼 AI agent 與向量庫會是下一個要回答這三題的對象。 ]]></description>
+    <pubDate>Sat, 02 Jan 2027 07:58:00 GMT</pubDate>
+  </item><item>
+    <title>94% 有 AI 政策，只有一半在持續監控：英國把「壞實務」寫下來之後</title>
+    <link>https://chdtw.github.io/market-intel/intel-15</link>
+    <guid>https://chdtw.github.io/market-intel/intel-15</guid>
+    <description><![CDATA[ 英格蘭銀行與 FCA 的 2026 年調查顯示，94% 的受訪金融機構有全公司 AI 政策，但持續監控、滲漏測試與定期再認證都只有約一半做到；高重要性系統過半靠第三方模型，機構對它們的深度理解卻只有 24%。本文整理英國「用既有規則執法」的路徑、日本金融廳把 AI 帶進檢查的訊號，以及台灣機構該先補的三份運行期證據。 ]]></description>
+    <pubDate>Sat, 02 Jan 2027 07:58:00 GMT</pubDate>
+  </item><item>
+    <title>Agent 的身分證印好了，權限卻還沒人發：監理語言與技術標準第一次對上</title>
+    <link>https://chdtw.github.io/market-intel/intel-14</link>
+    <guid>https://chdtw.github.io/market-intel/intel-14</guid>
+    <description><![CDATA[ FSB 最終報告要求每個 AI agent 有唯一識別碼並採最小代理權限，A2A 的 signed Agent Card 與 MCP 的 Enterprise-Managed Authorization 剛好是現成實作。本文整理監理要求與技術標準的對照、標準還沒補上的兩個缺口，以及金融機構的知識平台為什麼該從「建平台」改談「接權限」。 ]]></description>
+    <pubDate>Sat, 02 Jan 2027 07:58:00 GMT</pubDate>
+  </item><item>
     <title>數據治理開始以罰單計價：3.5 億美元、一條血緣，與你的 AI 可信度上限</title>
     <link>https://chdtw.github.io/market-intel/intel-13</link>
     <guid>https://chdtw.github.io/market-intel/intel-13</guid>
@@ -46,24 +64,6 @@
     <link>https://chdtw.github.io/tag/regulation</link>
     <guid>https://chdtw.github.io/tag/regulation</guid>
     <description><![CDATA[ 標記「監理動態」的文章，依主題分列，新的在前。 ]]></description>
-    <pubDate>Sat, 12 Dec 2026 14:44:17 GMT</pubDate>
-  </item><item>
-    <title>財富管理</title>
-    <link>https://chdtw.github.io/tag/wealth-management</link>
-    <guid>https://chdtw.github.io/tag/wealth-management</guid>
-    <description><![CDATA[ 標記「財富管理」的文章，依主題分列，新的在前。 ]]></description>
-    <pubDate>Sat, 12 Dec 2026 14:44:17 GMT</pubDate>
-  </item><item>
-    <title>知識金庫</title>
-    <link>https://chdtw.github.io/tag/knowledge-vault</link>
-    <guid>https://chdtw.github.io/tag/knowledge-vault</guid>
-    <description><![CDATA[ 標記「知識金庫」的文章，依主題分列，新的在前。 ]]></description>
-    <pubDate>Sat, 12 Dec 2026 14:44:17 GMT</pubDate>
-  </item><item>
-    <title>私人銀行</title>
-    <link>https://chdtw.github.io/tag/private-banking</link>
-    <guid>https://chdtw.github.io/tag/private-banking</guid>
-    <description><![CDATA[ 標記「私人銀行」的文章，依主題分列，新的在前。 ]]></description>
     <pubDate>Sat, 12 Dec 2026 14:44:17 GMT</pubDate>
   </item>
     </channel>
